@@ -317,3 +317,14 @@ h1.nm.h1{margin:0;font-size:30px}
 .link.sm{font-size:13px;color:var(--danger)}
 #cmform{margin-bottom:14px}
 .btn.alt[aria-label="Curtir"][aria-pressed=true] svg{fill:#B3261E}
+
+/* complementos (telas reescritas) */
+.top .h2{margin:0;flex:1}
+.top .h2:empty{display:none}
+.work .t,.work .m{display:block}
+.work>span:nth-child(2){min-width:0}
+.mch .btn{flex:none}
+.mpanel .m{margin:0;font-weight:700;color:var(--card-mute)}
+.hero>span{display:block}
+.row.subgap{margin-top:18px}
+.me .who{min-width:0}
