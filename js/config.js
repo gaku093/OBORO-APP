@@ -13,8 +13,8 @@
  * segredo guardado nos "Secrets" da função (não no repositório).
  */
 window.OBORO_CONFIG = {
-  SUPABASE_URL: "https://dvreimjduimzwouxkrdl.supabase.co",
-  SUPABASE_KEY: "sb_publishable_OyUFfiDZcDaPfS0F8Uy-2w_3QGafWDr",
+  SUPABASE_URL: "https://iaadaadfyocdzvkpbklm.supabase.co",
+  SUPABASE_KEY: "sb_publishable_UM9yieNab8DwGegXErsOzQ_8-6ObGxc",
   // Endereço do site publicado: usado nos links de confirmação e de recuperação
   // de senha. Precisa estar na lista "Redirect URLs" do Supabase Auth.
   // Deixe vazio para usar o endereço atual da página.
